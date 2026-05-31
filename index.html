@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LM Design — студия дизайна интерьера</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="header">
+  <div class="container header__inner">
+    <a class="logo" href="index.html">LM Design</a>
+    <nav class="nav">
+      <a href="projects.html">проекты</a>
+      <a href="services.html">услуги</a>
+      <a href="contacts.html">контакты</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero container">
+    <div class="hero__image">
+      <img src="assets/img/hero.jpeg" alt="Интерьер LM Design">
+      <div class="hero__mark">Lm</div>
+    </div>
+    <p class="hero__subtitle">Студия дизайна интерьера в Санкт-Петербурге</p>
+  </section>
+
+  <section class="container section-about">
+    <h1 class="section-title">Кто мы?</h1>
+    <div class="about">
+      <img src="assets/img/about.jpeg" alt="Команда LM Design">
+      <p>Мы — Елена и Мария, творческий дуэт, создающий гармоничные и осмысленные пространства. Наша сила — в синтезе двух взглядов: внимательности к деталям и смелости в концепциях. Мы верим, что идеальный интерьер рождается там, где функциональность встречается с эмоцией, а индивидуальность заказчика становится главным источником вдохновения.</p>
+    </div>
+  </section>
+
+  <section class="offer-section">
+    <div class="container"><h1 class="section-title">Что мы предлагаем?</h1></div>
+    <div class="offer-band">
+      <div class="container offer-shell">
+        <div class="offer-carousel" id="servicesCarousel">
+          <a class="offer-card" href="services.html#drawings">
+            <img src="assets/img/service-1.jpg" alt="Чертежи"><span>Чертежи</span>
+          </a>
+          <a class="offer-card" href="services.html#apartment-design">
+            <img src="assets/img/service-2.jpg" alt="Дизайн-проект квартиры"><span>Дизайн-проект квартиры</span>
+          </a>
+          <a class="offer-card" href="services.html#house-design">
+            <img src="assets/img/service-3.jpg" alt="Дизайн-проект дома"><span>Дизайн-проект дома</span>
+          </a>
+          <a class="offer-card" href="services.html#supervision">
+            <img src="assets/img/service-4.jpg" alt="Авторский надзор"><span>Авторский надзор</span>
+          </a>
+          <a class="offer-card" href="services.html#consultation">
+            <img src="assets/img/service-5.jpg" alt="Консультация перед покупкой"><span>Консультация</span>
+          </a>
+        </div>
+        <button class="round-arrow" type="button" aria-label="Показать следующие услуги" data-carousel-next>›</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__cta">Поработаем вместе?</div>
+  <div class="footer__line"></div>
+  <div class="container footer__bottom">
+    <div class="socials">
+      <a href="https://t.me/lmdesignn" target="_blank" aria-label="Telegram">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M7.1 12.2 17 8.2l-2.1 8.9-3.1-2.7-2 2.1.4-3.4 5-3.5-6.2 2.8z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/lenka.savva/" target="_blank" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="4.5" width="15" height="15" rx="4.2"/><circle cx="12" cy="12" r="3.5"/><circle class="social-dot" cx="16.5" cy="7.5" r="1"/></svg>
+      </a>
+      <a href="https://wa.me/79119009099" target="_blank" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.7 18.4 6.9 15.5a7.2 7.2 0 1 1 2.2 2.1z"/><path d="M9.2 8.6c.5-.3.9-.2 1.2.3l.6 1c.2.3.1.6-.1.9l-.4.4c.7 1.3 1.7 2.3 3 2.9l.5-.4c.3-.2.6-.2.9-.1l1 .6c.5.3.6.8.2 1.3-.6.8-1.8.9-3.3.1-2-1-3.5-2.6-4.5-4.7-.4-1-.1-1.7.9-2.3z"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
